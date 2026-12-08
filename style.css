@@ -1,0 +1,141 @@
+/* GENERALES */
+html {
+    scroll-behavior: smooth;
+}
+
+h3{
+padding: 15px;
+}
+
+h4{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* NAV */
+.active {
+    background-color: #E6B707;
+    color: white !important;
+}
+
+a.nav-link {
+    padding: 40px 30px !important;
+    transition: all ease .4s;
+}
+
+a.nav-link:hover {
+    background-color: #E6B707;
+    color:white !important;
+}
+
+nav.navbar {
+    padding: 0 !important;
+    font-weight: 500;
+}
+
+li.nav-item {
+    border-left: solid 1px #E6E9E5;
+}
+
+li.nav-item:last-child {
+    border-right: solid 1px #E6E9E5;
+}
+
+/* SECCION 1 - AMARILLA */
+.encabezado-amarillo{
+    background-color: #E6B707;
+    background-image: url(imagenes/separador1.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: bottom center;
+    color: white;
+    text-align: center;
+    padding: 80px 0;
+}
+
+/* SECCION 2 - FEATURES */
+.features {
+    background-image: url(imagenes/separador2.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: bottom center;
+    padding-bottom: 60px;
+}
+.features img{
+    width: 100%;
+    max-width: 200px;
+}
+
+.features p{
+    color: gray;
+
+}
+
+/* SECCION 3 - SOME */
+.some{
+    background-color: #F1F3EE;
+    background-image: url(imagenes/separador3.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: bottom center;
+    padding: 60px;
+    padding-bottom: 350px;
+}
+/* SECCION 4 - our */
+.our{
+    background-image: url(imagenes/separador4.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: bottom center;
+    padding: 60px;
+    padding-bottom: 120px;
+}
+
+.bg-yellow{
+    background-color: #E6B707;
+    padding: 3px;
+    color: white;
+}
+
+/* SECCION 5 - GRAFICAS */
+.graficas{
+    background-color: #E6B707;
+    padding: 60px;
+    padding-bottom: 120px;
+}
+.graficas-items{
+    display: flex;
+    justify-content: space-around;
+
+
+}
+.graficas-items img{
+    width: 150px;
+}
+
+.graficas-items p{
+    color: white;
+}
+/* MEDIA QUERY */
+
+/* Large devices (less than 1200px) */
+@media (max-width: 1200px) { }
+
+/* Medium devices (less than 992px) */
+@media (max-width: 992px) { 
+    li.nav-item {
+        border-top: solid 1px #E6E9E5;
+        border-left: none;
+    }
+
+    li.nav-item:last-child {
+    border-right: none;
+    border-bottom: solid 1px #E6E9E5;
+    }
+}
+
+/* Small devices (less than 768px) */
+@media (max-width: 768px) { }
+
+/* Extra small devices (less than 576px) */
+@media (max-width: 576px) { }

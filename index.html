@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mockup Amarillo</title>
+    <meta name="description" content="Tarea 5: se usa boostrap para replicar el mockup proporcionado">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg">
+    <link rel="shortcut icon" href="favicon/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+
+    <!-- BOOSTRAP CSS-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <!-- ESTILOS PROPIOS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <!-- COMPONENTE NAVBAR DE BOOTSTRAP 5 -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top py-0">
+
+            <!-- CONTAINER / CONTAINER FLUID -->
+            <div class="container">
+
+                <!-- LOGO IMAGEN / TEXTO -->
+                <a class="navbar-brand" href="#"><img src="imagenes/logo.jpg" alt="Logotipo your logo"></a>
+
+                <!-- BOTÓN MENÚ COLAPSADO (HAMBURUESA) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu02">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- CONTENEDOR LISTA DE VÍNCULOS -->
+                <div class="collapse navbar-collapse" id="menu02">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#some">PAGES</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">FEATURES</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#our  ">BLOG</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#footer">CONTACT</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- CONTENEDOR SLIDER -->
+        <div id="carouselExample" class="carousel slide">
+
+            <!-- INDICADORES -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+            </div>
+
+            <!-- IMAGENES O CONTENIDO SLIDES -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="imagenes/banner1.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagenes/banner2.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagenes/banner3.jpg" class="d-block w-100" alt="...">
+                </div>
+            </div>
+
+            <!-- FLECHA ANTERIOR -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+
+            <!-- FLECHA SIGUIENTE -->
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+
+        <!-- SECCION 1 - AMARILLA -->
+        <div class="container-fluid encabezado-amarillo">
+            <h1 class="fw-bold">Create Your Own Genuine Web Masterpiece</h1>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+        </div>
+    </header>
+
+
+    <!-- SECCION 2 - FEATURES -->
+    <section class="features text-center" id="features">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6 col-lg-4 p-5">
+                    <img src="imagenes/icono-ideas.jpg" alt="ideas">
+                    <h3>Ideas</h3>
+                    <p>Lorem iDsum dolor sit amer. consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua.</p>
+                </div>
+                <div class="col-md-6 col-lg-4 p-5">
+                    <img src="imagenes/icono-research.jpg" alt="Make research">
+                    <h3>Make research</h3>
+                    <p>Lorem iDsum dolor sit amer. consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua.</p>
+                </div>
+                <div class="col-md-6 col-lg-4 p-5">
+                    <img src="imagenes/icono-work.jpg" alt="Do the work">
+                    <h3>Do the work</h3>
+                    <p>Lorem iDsum dolor sit amer. consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION 3 - SOME -->
+    <section class="some" id="some">
+        <div class="container">
+            <div class="row text-center">
+                <h2 class="fw-bold">Some of Our Work</h2>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION 4 - OUR -->
+    <section class="our" id="our">
+        <div class="container text-center">
+            <div class="row">
+                <h2 class="fw-bold">Our Last Story</h2>
+                <p class="mb-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+
+                <div class="col-md-4 g-3">
+                    <img src="imagenes/img-pre-cactus.jpg" alt="Fotografia catus" class="card-img-top">
+                    <div class="card-body bg-yellow">
+                        <h4 class="card-title">Story name</h4>
+                    </div>
+                </div>
+
+                <div class="col-md-4 g-3">
+                    <img src="imagenes/img-pre-gato.jpg" alt="Fotografia gato" class="card-img-top">
+                    <div class="card-body bg-yellow">
+                        <h4 class="card-title">Story name</h4>
+                    </div>
+                </div>
+
+                <div class="col-md-4 g-3">
+                    <img src="imagenes/img-pre-lentes.jpg" alt="Fotografia lentes" class="card-img-top">
+                    <div class="card-body bg-yellow">
+                        <h4 class="card-title">Story name</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION 5 - GRAFICAS -->
+    <section class="graficas" id="graficas">
+        <div class="container text-center">
+            <div class="row justify-content-center text-center">
+                <div class="graficas-items g-0">
+                    <div class="col-6 col-md-2">
+                        <img src="imagenes/gr-01in.jpg" alt="Gráfica InDesign">
+                        <p>InDesign</p>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <img src="imagenes/gr-02af.jpg" alt="Gráfica After Effect ">
+                        <p>After Effect</p>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <img src="imagenes/gr-03ill.jpg" alt="Gráfica Illustrator ">
+                        <p>Illustrator</p>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <img src="imagenes/gr-04ph.jpg" alt="Gráfica Photoshop ">
+                        <p>Photoshop</p>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <img src="imagenes/gr-05pr.jpg" alt="Gráfica Premiere ">
+                        <p>Premiere</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+
+    <!-- boostrap js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+
+    <!-- script carouser boostrap -->
+    <script>var myCarousel = document.querySelector('#carouselExample')
+        var carousel = new bootstrap.Carousel(myCarousel, {
+            interval: 5000,
+            wrap: true
+        })</script>
+</body>
+
+</html>
