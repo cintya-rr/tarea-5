@@ -103,14 +103,9 @@ li.nav-item:last-child {
     padding: 60px;
     padding-bottom: 120px;
 }
-.graficas-items{
-    display: flex;
-    justify-content: space-around;
-
-
-}
 .graficas-items img{
     width: 150px;
+    max-width: 100%;
 }
 
 .graficas-items p{
